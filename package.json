@@ -10,14 +10,14 @@
   },
   "bugs": "https://github.com/paperjs/paper.js/issues",
   "contributors": [
-    "Jürg Lehni <juerg@scratchdisk.com> (http://scratchdisk.com)",
+    "J\u00fcrg Lehni <juerg@scratchdisk.com> (http://scratchdisk.com)",
     "Jonathan Puckey <jonathan@studiomoniker.com> (http://studiomoniker.com)"
   ],
   "main": "dist/paper-full.js",
   "scripts": {
     "precommit": "gulp jshint --branch develop",
     "prepush": "gulp test --branch develop",
-    "build": "gulp build",
+    "build": "node init && gulp build",
     "dist": "gulp dist",
     "zip": "gulp zip",
     "docs": "gulp docs",
